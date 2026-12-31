@@ -1,0 +1,84 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | MIND MAZE{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div>
+        <div class="eyebrow">PARTICIPANT DASHBOARD</div>
+        <h1>Welcome, {{ user.first_name|default:user.username }}!</h1>
+        <p>Complete each level and unlock the next challenge.</p>
+    </div>
+
+    <div class="score-box">
+        <small>YOUR SCORE</small>
+        <strong>{{ score }}</strong>
+        <small>POINTS</small>
+    </div>
+</div>
+
+<div class="level-list">
+
+    {% for item in level_data %}
+
+    <article class="level-card {% if not item.unlocked %}locked{% endif %}">
+
+        <div class="level-info">
+
+            <div class="eyebrow">
+                LEVEL {{ item.level.order }}
+            </div>
+
+            <h2>{{ item.level.title }}</h2>
+
+            <p>{{ item.level.description }}</p>
+
+            <small>
+                {{ item.solved }} / {{ item.total }} puzzles solved
+            </small>
+
+        </div>
+
+        <div class="level-action">
+
+            {% if item.completed %}
+
+                <span class="status done">
+                    Completed ✓
+                </span>
+
+                <a class="btn" href="{% url 'level_detail' item.level.id %}">
+                    View Level
+                </a>
+
+            {% elif item.unlocked %}
+
+                <a class="btn" href="{% url 'level_detail' item.level.id %}">
+                    Open Level
+                </a>
+
+            {% else %}
+
+                <span class="status locked-text">
+                    🔒 Locked
+                </span>
+
+                <small>Complete the previous level to unlock.</small>
+
+            {% endif %}
+
+        </div>
+
+    </article>
+
+    {% empty %}
+
+        <p>No active levels are available yet. Please contact the event administrator.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

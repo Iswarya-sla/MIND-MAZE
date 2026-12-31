@@ -1,0 +1,1038 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-12-29T11:25:35.879Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Level 1: Number Trail",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-12-29T11:34:34.611Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "1",
+    "object_repr": "Level 1: Number Trail - Puzzle 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-12-30T12:02:06.398Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Level 1: Number Trail",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Password clue\", \"Unlock password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-12-30T12:27:40.924Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Level 1: Number Trail",
+    "action_flag": 2,
+    "change_message": "[{\"added\": {\"name\": \"puzzle\", \"object\": \"Level 1: Number Trail - Puzzle 1\"}}, {\"added\": {\"name\": \"puzzle\", \"object\": \"Level 1: Number Trail - Puzzle 1\"}}, {\"added\": {\"name\": \"puzzle\", \"object\": \"Level 1: Number Trail - Puzzle 1\"}}, {\"added\": {\"name\": \"puzzle\", \"object\": \"Level 1: Number Trail - Puzzle 1\"}}, {\"changed\": {\"name\": \"puzzle\", \"object\": \"Level 1: Number Trail - Puzzle 1\", \"fields\": [\"Question\", \"Answer\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-12-30T12:29:27.025Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Level 1: Number Trail",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-12-30T13:37:11.209Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: THE FINAL KEY",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-12-30T13:39:12.183Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "6",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-12-30T13:40:15.073Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "7",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 2",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-12-30T14:46:12.108Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "8",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 3",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-12-30T14:46:47.236Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "9",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 4",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-12-30T14:47:30.552Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "10",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 5",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-12-30T14:49:53.774Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "10",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 5",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-12-30T14:50:39.971Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "11",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 6",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-12-30T14:51:09.358Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "11",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 6",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-12-30T14:51:35.782Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "11",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 6",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-12-30T14:52:24.688Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: THE FINAL KEY",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-12-31T10:39:42.494Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: THE FINAL KEY",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-12-31T10:41:17.196Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: THE FINAL KEY",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-12-31T10:59:25.636Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "10",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 5",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is final question\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-12-31T11:10:15.225Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "6",
+    "object_repr": "Level 1: THE FINAL KEY - Puzzle 1",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-12-31T13:41:13.457Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: MIND MAZE – Question Bank",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Title\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-12-31T13:46:35.081Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: MIND MAZE – Question Bank",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-12-31T13:47:14.867Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "6",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 1",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Question\", \"Answer\", \"Hint\", \"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-12-31T13:47:43.654Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "7",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 2",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Question\", \"Answer\", \"Hint\", \"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-12-31T13:49:29.115Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "8",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 3",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Question\", \"Answer\", \"Hint\", \"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-12-31T13:50:08.713Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "9",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 4",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Question\", \"Answer\", \"Hint\", \"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-12-31T13:50:48.167Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "10",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 5",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Question\", \"Answer\", \"Hint\", \"Category\", \"Is final question\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-12-31T13:51:46.100Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "12",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 6",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-12-31T13:52:46.816Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "13",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 7",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-12-31T13:53:31.616Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "14",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 8",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-12-31T13:53:46.234Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "6",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 1",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-12-31T13:53:57.437Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "7",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 2",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-12-31T13:54:07.841Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "8",
+    "object_repr": "Level 1: MIND MAZE – Question Bank - Puzzle 3",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-12-31T13:56:23.647Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Level 1: MIND MAZE – Question Bank",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Password clue\", \"Unlock password\"]}}]"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$fVTUQjia86eLQEVOrfAvIV$59gviYpaIuWxZ6Mw+WujOae2JsUWOO9JlECoKtAXGf4=",
+    "last_login": "2026-12-31T13:40:49.727Z",
+    "is_superuser": true,
+    "username": "Iswarya_SLA",
+    "first_name": "",
+    "last_name": "",
+    "email": "iswarya.sla@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-29T11:20:17.346Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ShFHaFCIHIdNWIj1vzi3QQ$NZJra+QRUZfAAEyoE+edOC89pmZNNgj1rMJcWriialI=",
+    "last_login": "2026-12-29T11:23:49.300Z",
+    "is_superuser": false,
+    "username": "Test_user",
+    "first_name": "Test",
+    "last_name": "",
+    "email": "test@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-29T11:23:48.604Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ZjoWPhY51diZBkCnvg6mdF$MA53vmO+wlEm1yb13EY5gUtP/6FPKMcRlISpP4xJYzE=",
+    "last_login": "2026-12-30T08:28:50.438Z",
+    "is_superuser": false,
+    "username": "IswaryaG",
+    "first_name": "iswarya",
+    "last_name": "G",
+    "email": "iswaryasla@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-30T08:28:50.075Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$sZnssb9E4XFHN0wwOOAWrm$Xc6BW1Ay4F/+XmYR/AglFXYV90hDFXhwS5G3JluDDPY=",
+    "last_login": "2026-12-30T08:33:42.092Z",
+    "is_superuser": false,
+    "username": "Hari",
+    "first_name": "hari",
+    "last_name": "prasath",
+    "email": "hari@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-30T08:33:41.794Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$mEXQbdbo45HJaxDIjyJTF9$fboe1nTGgP6Fd9UsTU5SmpHeHlEI8BlA5xAEY0/KzXY=",
+    "last_login": "2026-12-30T11:51:59.752Z",
+    "is_superuser": false,
+    "username": "Testuser",
+    "first_name": "Test",
+    "last_name": "User",
+    "email": "test1234@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-30T11:51:59.001Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$HLZhKus9LUaS7fA8SGDK6K$slHdv/t++mEkwt2p7lnzywyrzcRVGIb+vs/trH2VWfQ=",
+    "last_login": "2026-12-30T12:03:35.711Z",
+    "is_superuser": false,
+    "username": "new",
+    "first_name": "newuser",
+    "last_name": "",
+    "email": "new@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-30T12:03:35.059Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$oYrUYF1WJGfvIKEJIaGKNe$/fVvyu+EA3mOHli1yM6oNybTy1YQxMQePlK3TxnIrsw=",
+    "last_login": "2026-12-31T10:38:44.071Z",
+    "is_superuser": false,
+    "username": "test",
+    "first_name": "test",
+    "last_name": "test",
+    "email": "tests@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-31T10:38:43.359Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 8,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$32BJ7A6Whu6I1qV7m2ykvd$uUa9w8Q52nQ0+U2ELxIf7Hplq9DnIJ25AmM8tw57clk=",
+    "last_login": "2026-12-31T11:03:52.987Z",
+    "is_superuser": false,
+    "username": "demo",
+    "first_name": "demo",
+    "last_name": "demo",
+    "email": "demo123@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-31T11:03:52.686Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 9,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$J9cOyERMJ8mcuYWrnYUo3b$eFQBeIpI/CTbPixDGUncoiLJ4G8rfymSEk0rFI6gNdU=",
+    "last_login": "2026-12-31T13:34:35.822Z",
+    "is_superuser": false,
+    "username": "abcd",
+    "first_name": "abcd",
+    "last_name": "",
+    "email": "abcd@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-31T13:32:39.507Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 10,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$jPOxkTKD7OYpn9acQ0V2sm$Bsj1lus4BXjhAkxX3cmzVgKKWvazuHO52xEUK8hfDk0=",
+    "last_login": "2026-12-31T14:00:01.952Z",
+    "is_superuser": false,
+    "username": "ab12",
+    "first_name": "a1b2",
+    "last_name": "",
+    "email": "a@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-31T14:00:01.279Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "dqe3yd5slx9ffmyyns14bx15s8ewtcjz",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYpwIIEwdu8boji2G9oKJAJT1b9XSAztene6N8S0byXuVdY4MYyADVx-IaX8lPkw_EjzfTF5mbd1InMk5rTV3BaW1_Vs_wYl1QIjiHedQ_KusxQCo_ZILSERto1qz5idVVWUNIhNngiHEBpFHqS1ngN8vgjaOGE:1xjGhF:atVJqQWccqYPkActs6b9Oa8elKb_VRopTLmv8-j2-2Y",
+    "expire_date": "2027-01-14T14:00:01.961Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "mza3p6fsmuajfnkl3u9bpomhnc458hdn",
+  "fields": {
+    "session_data": ".eJxVjEsOwiAUAO_y1oZA-Xfp3jMQ3gOkaiAp7cp4d9OkC93OTOYNIe5bDfvIa1gSzCDg8ssw0jO3Q6RHbPfOqLdtXZAdCTvtYLee8ut6tn-DGkeFGbRNkkuSduJISAqTUE5RUVxI4bNF6-RkvU6Oi-IUoUdpDGrkSotiOHy-yuU3Bg:1xisPs:4xd9Kf1TZOysSAiGQExVb8tzXMENMK1U4-LuExZz86U",
+    "expire_date": "2027-01-13T12:04:28.418Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "r6rmaqr7x0wy0ihrd1oilqxp20mlhcon",
+  "fields": {
+    "session_data": ".eJxVjEsOwiAUAO_y1oZA-Xfp3jMQ3gOkaiAp7cp4d9OkC93OTOYNIe5bDfvIa1gSzCDg8ssw0jO3Q6RHbPfOqLdtXZAdCTvtYLee8ut6tn-DGkeFGbRNkkuSduJISAqTUE5RUVxI4bNF6-RkvU6Oi-IUoUdpDGrkSotiOHy-yuU3Bg:1xiVK3:QdybUgGBf58VByOdFfeOmqLHuxv-oVHe_kLz-iqNPPk",
+    "expire_date": "2027-01-12T11:24:55.090Z"
+  }
+},
+{
+  "model": "game.level",
+  "pk": 2,
+  "fields": {
+    "order": 1,
+    "title": "MIND MAZE – Question Bank",
+    "description": "Solve all eight challenges and combine your answers to unlock the final password.",
+    "is_active": true,
+    "password_clue": "You have solved all eight challenges. Now collect the hidden characters!\r\n\r\nFinal clues:\r\n1. Take the first two letters from Question 4 (Coding and Decoding).\r\n2. Take the last digit from Question 1 (Simple Interest).\r\n3. Take the first letter from Question 5 (Alphabets).\r\n4. Take the last digit from Question 3 (Time, Speed and Distance).\r\n5. Add the multiplication symbol used in Question 6.\r\n6. Take the first two letters from Question 7 (Seating Arrangement).\r\nCombine the characters in the exact order. Do not add spaces.",
+    "unlock_password": "NK0A0*ST"
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 6,
+  "fields": {
+    "level": 2,
+    "question": "A sum of money amounts to ₹6,600 in 2 years and ₹7,200 in 4 years at simple interest. Find the original principal.",
+    "answer": "6000",
+    "hint": "Compare the two maturity amounts before trying to determine the initial investment.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 1,
+    "category": "Simple Interest",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 7,
+  "fields": {
+    "level": 2,
+    "question": "A and B together can complete a job in 12 days. A alone can complete it in 20 days. They work together for 4 days, after which A leaves. How many additional days will B take to finish the remaining work?",
+    "answer": "20",
+    "hint": "Think of the entire job as one complete unit. Track the portion completed before the worker leaves.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 2,
+    "category": "Time and Work",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 8,
+  "fields": {
+    "level": 2,
+    "question": "A person travels from City A to City B at 40 km/h and returns along the same route at 60 km/h. If the total journey takes 5 hours, find the one-way distance.",
+    "answer": "120",
+    "hint": "The two parts of the journey cover equal distances, but do not take equal amounts of time.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 3,
+    "category": "Time, Speed and Distance",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 9,
+  "fields": {
+    "level": 2,
+    "question": "In a code, each letter is shifted forward by a number of positions equal to its position in the word. For example, CAT becomes DBW. Using the same rule, encode MIND.",
+    "answer": "NKQH",
+    "hint": "The shift is not identical for every letter. Examine the position of each character within the word.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 4,
+    "category": "Coding and Decoding",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 10,
+  "fields": {
+    "level": 2,
+    "question": "Starting from the first letter of the English alphabet, remove every second letter. From the remaining letters, again remove every second letter, continuing until only one letter remains. Which letter survives?",
+    "answer": "A",
+    "hint": "Write down the letters that survive each round rather than trying to track all positions mentally.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 5,
+    "category": "Alphabet Reasoning",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 12,
+  "fields": {
+    "level": 2,
+    "question": "In a special operation, @ means addition, # means subtraction, $ means multiplication and % means division. Evaluate:\r\n\r\n24 % 4 $ 3 @ 5 # 2\r\n\r\nUse the usual order of mathematical precedence.",
+    "answer": "21",
+    "hint": "The symbols have their own meanings, but the order in which operations are performed still matters.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 6,
+    "category": "Symbol Reasoning",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 13,
+  "fields": {
+    "level": 2,
+    "question": "Six people P, Q, R, S, T and U sit in a straight row facing north.\r\n- R is third from the left.\r\n- P sits immediately to the right of R.\r\n- U sits at the extreme right.\r\n- Q sits immediately to the left of U.\r\n- S sits to the left of R.\r\n- T sits between S and R.\r\n  Find the arrangement from left to right.",
+    "answer": "STRPQU",
+    "hint": "Fix the positions that are described by an exact numbered position or an extreme end first.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 7,
+    "category": "Seating Arrangement",
+    "is_final_question": false
+  }
+},
+{
+  "model": "game.puzzle",
+  "pk": 14,
+  "fields": {
+    "level": 2,
+    "question": "Find the missing number:\r\n\r\n2, 6, 15, 31, 56, 92, ?",
+    "answer": "141",
+    "hint": "Look at the changes between consecutive terms, not just the terms themselves.",
+    "points": 10,
+    "is_active": true,
+    "display_order": 8,
+    "category": "Number Series",
+    "is_final_question": true
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 3,
+  "fields": {
+    "user": 1,
+    "puzzle": 6,
+    "submitted_answer": "45",
+    "is_correct": false,
+    "points_awarded": 0,
+    "submitted_at": "2026-12-31T10:58:53.234Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 4,
+  "fields": {
+    "user": 1,
+    "puzzle": 6,
+    "submitted_answer": "159",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T10:59:50.772Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 5,
+  "fields": {
+    "user": 1,
+    "puzzle": 7,
+    "submitted_answer": "CSBJO",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:00:02.784Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 6,
+  "fields": {
+    "user": 1,
+    "puzzle": 8,
+    "submitted_answer": "74",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:00:14.041Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 7,
+  "fields": {
+    "user": 1,
+    "puzzle": 9,
+    "submitted_answer": "7.5",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:00:21.748Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 8,
+  "fields": {
+    "user": 1,
+    "puzzle": 10,
+    "submitted_answer": "ACDBE",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:00:33.311Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 9,
+  "fields": {
+    "user": 8,
+    "puzzle": 6,
+    "submitted_answer": "159",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:04:33.452Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 10,
+  "fields": {
+    "user": 8,
+    "puzzle": 7,
+    "submitted_answer": "CSBJO",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:04:42.080Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 11,
+  "fields": {
+    "user": 8,
+    "puzzle": 8,
+    "submitted_answer": "74",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:04:48.779Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 12,
+  "fields": {
+    "user": 8,
+    "puzzle": 9,
+    "submitted_answer": "7.5",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:04:55.894Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 13,
+  "fields": {
+    "user": 8,
+    "puzzle": 10,
+    "submitted_answer": "ACDBE",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T11:05:04.488Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 14,
+  "fields": {
+    "user": 9,
+    "puzzle": 6,
+    "submitted_answer": "22",
+    "is_correct": false,
+    "points_awarded": 0,
+    "submitted_at": "2026-12-31T13:34:44.005Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 15,
+  "fields": {
+    "user": 9,
+    "puzzle": 6,
+    "submitted_answer": "232",
+    "is_correct": false,
+    "points_awarded": 0,
+    "submitted_at": "2026-12-31T13:34:47.579Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 16,
+  "fields": {
+    "user": 9,
+    "puzzle": 6,
+    "submitted_answer": "323",
+    "is_correct": false,
+    "points_awarded": 0,
+    "submitted_at": "2026-12-31T13:34:51.452Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 17,
+  "fields": {
+    "user": 9,
+    "puzzle": 6,
+    "submitted_answer": "159",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T13:35:06.549Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 18,
+  "fields": {
+    "user": 9,
+    "puzzle": 7,
+    "submitted_answer": "CSBJO",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T13:35:21.462Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 19,
+  "fields": {
+    "user": 9,
+    "puzzle": 8,
+    "submitted_answer": "74",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T13:35:27.609Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 20,
+  "fields": {
+    "user": 9,
+    "puzzle": 9,
+    "submitted_answer": "7.5",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T13:35:33.833Z"
+  }
+},
+{
+  "model": "game.submission",
+  "pk": 21,
+  "fields": {
+    "user": 9,
+    "puzzle": 10,
+    "submitted_answer": "ACDBE",
+    "is_correct": true,
+    "points_awarded": 10,
+    "submitted_at": "2026-12-31T13:36:05.361Z"
+  }
+},
+{
+  "model": "game.levelprogress",
+  "pk": 1,
+  "fields": {
+    "user": 1,
+    "level": 2,
+    "password_unlocked": true,
+    "unlocked_at": "2026-12-31T11:01:08.204Z"
+  }
+},
+{
+  "model": "game.levelprogress",
+  "pk": 2,
+  "fields": {
+    "user": 8,
+    "level": 2,
+    "password_unlocked": true,
+    "unlocked_at": "2026-12-31T11:06:46.271Z"
+  }
+},
+{
+  "model": "game.levelprogress",
+  "pk": 3,
+  "fields": {
+    "user": 9,
+    "level": 2,
+    "password_unlocked": true,
+    "unlocked_at": "2026-12-31T13:36:22.322Z"
+  }
+}
+]

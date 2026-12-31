@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}MIND MAZE | Think. Solve. Win.{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="eyebrow">THE INDIVIDUAL PUZZLE CHALLENGE</div>
+  <h1>MIND <span>MAZE</span></h1>
+  <p class="tagline">Think. Solve. Win.</p>
+  <p>Enter a series of aptitude and logical reasoning challenges. Solve each puzzle to unlock the next stage.</p>
+  <div class="actions"><a class="btn" href="{% url 'register' %}">Register & Start</a><a class="btn secondary" href="{% url 'login' %}">Student Login</a></div>
+</section>
+<section class="info-grid">
+  <article><b>01</b><h3>Register</h3><p>Create your individual participant account.</p></article>
+  <article><b>02</b><h3>Solve</h3><p>Answer the puzzles and earn points.</p></article>
+  <article><b>03</b><h3>Unlock</h3><p>Complete a level to move to the next one.</p></article>
+</section>
+{% endblock %}

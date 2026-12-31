@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Student Registration{% endblock %}
+{% block content %}
+<div class="form-card"><h2>Participant Registration</h2><p>Create your individual MIND MAZE account.</p>
+<form method="post">{% csrf_token %}{% include "game/form_fields.html" %}<button class="btn full">Create Account</button></form>
+<p class="muted">Already registered? <a href="{% url 'login' %}">Login here</a>.</p></div>
+{% endblock %}
