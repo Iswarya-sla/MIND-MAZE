@@ -3,7 +3,10 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "change-this-secret-key-before-deployment"
 DEBUG = True
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
+ALLOWED_HOSTS = [
+    "mind-maze-4um5.onrender.com",
+    "localhost",
+    "127.0.0.1",]
 
 INSTALLED_APPS = [
     "django.contrib.admin",
